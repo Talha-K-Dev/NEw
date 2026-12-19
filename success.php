@@ -18,12 +18,11 @@
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
-<div class="topbar">Local delivery across Greater Waterbury, Connecticut &nbsp;•&nbsp; Order online</div>
+<div class="topbar">Local delivery &nbsp;•&nbsp; Order online</div>
 <header class="site-header">
   <div class="container header-inner">
-    <a class="logo" href="index.html" aria-label="Fig &amp; Olive Charcuterie home">
-      <span class="logo-name">Fig &amp; Olive</span>
-      <span class="logo-sub">CHARCUTERIE</span>
+    <a class="logo logo-img" href="index.html" aria-label="Fig &amp; Olive Charcuterie home">
+      <img src="assets/img/logo.png" alt="Fig &amp; Olive Charcuterie" width="360" height="360">
     </a>
     <nav class="main-nav" id="main-nav" aria-label="Main">
       <ul>
@@ -95,7 +94,7 @@ $h = fn($v) => htmlspecialchars((string)$v, ENT_QUOTES, 'UTF-8');
     </div>
   </div>
 </footer>
-<div class="footer-bottom"><div class="container"><span>© <span id="year">2026</span> Fig &amp; Olive Charcuterie</span><span>Delivery only • Online payments only</span><span>Greater Waterbury, CT</span></div></div>
+<div class="footer-bottom"><div class="container"><span>© <span id="year">2026</span> Fig &amp; Olive Charcuterie</span><span>Delivery only • Online payments only</span></div></div>
 <script src="assets/js/products.js"></script>
 <script src="assets/js/main.js"></script>
 
