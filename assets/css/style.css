@@ -248,6 +248,7 @@ section + section { margin-top: 28px; }
 @media (max-width: 1180px) { .main-nav ul { gap: 22px; } }
 @media (max-width: 980px) {
   .header-inner { grid-template-areas: "toggle logo cta"; }
+  .main-nav { justify-self: stretch; }
   .logo-img img { width: 100px; height: 100px; }
 }
 @media (max-width: 560px) {
