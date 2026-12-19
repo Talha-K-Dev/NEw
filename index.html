@@ -14,7 +14,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/style.css?v=2">
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -22,7 +22,7 @@
 <header class="site-header">
   <div class="container header-inner">
     <a class="logo logo-img" href="index.html" aria-label="Fig &amp; Olive Charcuterie home">
-      <img src="assets/img/logo.png" alt="Fig &amp; Olive Charcuterie" width="360" height="360">
+      <img src="assets/img/logo.png" alt="Fig &amp; Olive Charcuterie" width="104" height="104">
     </a>
     <nav class="main-nav" id="main-nav" aria-label="Main">
       <ul>
