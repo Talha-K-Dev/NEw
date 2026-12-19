@@ -3,7 +3,7 @@
 window.FO = {
   deliveryFee: 0,      // USD. 0 shows "Included". Must match DELIVERY_FEE_CENTS in api/config.php
   leadDays: 2,         // earliest bookable date = today + leadDays
-  towns: ["Waterbury", "Watertown", "Wolcott", "Middlebury", "Southbury"],
+  towns: ["Watertown", "Wolcott", "Middlebury", "Southbury"],
   products: [
     { id: "small",  name: "Small board",  tagline: "Perfect for an intimate gathering.", serves: "Serves 2 to 4", price: 75,  min: 1,  img: "assets/img/board-small.jpg",
       desc: "A beautiful assortment of 6 premium cheeses, cured meats and seasonal gourmet accompaniments." },

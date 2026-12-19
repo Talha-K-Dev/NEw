@@ -18,7 +18,7 @@ return [
     // Keep these in sync with assets/js/products.js
     'delivery_fee_cents' => 0,
     'lead_days' => 2,
-    'towns' => ['Waterbury', 'Watertown', 'Wolcott', 'Middlebury', 'Southbury'],
+    'towns' => ['Watertown', 'Wolcott', 'Middlebury', 'Southbury'],
 
     // Prices that are actually charged (in cents). The browser can't change these.
     'products' => [

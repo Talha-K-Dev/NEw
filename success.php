@@ -95,7 +95,7 @@ $h = fn($v) => htmlspecialchars((string)$v, ENT_QUOTES, 'UTF-8');
   </div>
 </footer>
 <div class="footer-bottom"><div class="container"><span>© <span id="year">2026</span> Fig &amp; Olive Charcuterie</span><span>Delivery only • Online payments only</span></div></div>
-<script src="assets/js/products.js"></script>
+<script src="assets/js/products.js?v=2"></script>
 <script src="assets/js/main.js"></script>
 
 </body>
